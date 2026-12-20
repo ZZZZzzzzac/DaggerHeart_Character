@@ -1,5 +1,7 @@
 # Daggerheart 电子人物卡
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 本项目是一个为 [Daggerheart](https://www.daggerheart.com/) TTRPG 设计的粉丝制作的电子人物卡工具。
 
 ## ✨ 项目特点
